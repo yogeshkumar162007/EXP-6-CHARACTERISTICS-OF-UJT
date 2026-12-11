@@ -36,7 +36,10 @@ Find the value of VP from the graph and calculate η. Similarly, determine the i
 9. OBSERVATION
 
 Simulation Results:
+<img width="1280" height="672" alt="image" src="https://github.com/user-attachments/assets/d2c1aeca-4afa-49e3-9df5-fcc525aedc14" />
+<img width="1280" height="678" alt="image" src="https://github.com/user-attachments/assets/4fa70bd9-2906-4c90-813a-e268bd881c81" />
 
+<img width="1280" height="671" alt="image" src="https://github.com/user-attachments/assets/bb534d51-dc8d-4e2e-8587-383373e4fe58" />
 
 
 
